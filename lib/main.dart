@@ -11,9 +11,35 @@ class Principal extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Center(
-        child: Text(
-          "SERVICIO NACIONAL DE APRENDIZAJE - SENA",
-          style: TextStyle(color: Colors.blue, decoration: TextDecoration.none),
+        child: Column(
+          children: [
+            Text(
+              "SERVICIO NACIONAL DE APRENDIZAJE - SENA",
+              style: TextStyle(
+                color: Colors.blue,
+                fontSize: 32,
+                decoration: TextDecoration.none,
+              ),
+            ),
+
+            Text(
+              "CENTRO DE COMERCIO Y SERVICIOS",
+              style: TextStyle(
+                color: Colors.blue,
+                fontSize: 32,
+                decoration: TextDecoration.none,
+              ),
+            ),
+
+            Text(
+              "ANALISIS Y DESARROLLO DE SISTEMAS DE INFORMACION",
+              style: TextStyle(
+                color: Colors.blue,
+                fontSize: 32,
+                decoration: TextDecoration.none,
+              ),
+            ),
+          ],
         ),
       ),
       debugShowCheckedModeBanner: false,
